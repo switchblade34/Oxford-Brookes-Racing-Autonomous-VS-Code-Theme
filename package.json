@@ -1,0 +1,56 @@
+{
+  "name": "oxford-brookes-racing-autonomous-theme",
+  "displayName": "Oxford Brookes Racing Autonomous Theme",
+  "description": "Dark and Light themes for Oxford Brookes Racing Autonomous (OBRA), built from the team's Racing Pink, Neo Turquoise, Ash and Carbon Grey brand colours.",
+  "version": "1.0.0",
+  "publisher": "switchblade34",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "oxford brookes racing autonomous",
+    "obra",
+    "formula student",
+    "driverless",
+    "autonomous racing",
+    "dark theme",
+    "light theme",
+    "oled",
+    "racing pink",
+    "neo turquoise",
+    "ros",
+    "c++",
+    "python"
+  ],
+  "icon": "images/obra_icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme/issues"
+  },
+  "homepage": "https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme#readme",
+  "license": "CC-BY-NC-ND-4.0",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Oxford Brookes Racing Autonomous Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/obra-dark-color-theme.json"
+      },
+      {
+        "label": "Oxford Brookes Racing Autonomous Light",
+        "uiTheme": "vs",
+        "path": "./themes/obra-light-color-theme.json"
+      }
+    ]
+  }
+}
