@@ -255,7 +255,7 @@ def tokens(P):
              pun=P["pun"], orchid=P["orchid"], pink=P["s_kw"], aqua=P["s_sup"], turq=P["s_ent"], sky=P["s_const"])
     rules = [
         ("Comment", "comment punctuation.definition.comment", "comment", "italic"),
-        ("Comment doc keyword", "comment.block.documentation keyword storage.type.class.jsdoc", "comment", "italic bold"),
+        ("Comment doc keyword", "keyword.other.documentation storage.type.class.jsdoc", "comment", "italic bold"),
         ("String", "string punctuation.definition.string", "string", None),
         ("String interpolation", "punctuation.definition.template-expression punctuation.section.embedded meta.template.expression", "pink", None),
         ("Regex", "string.regexp", "aqua", None),
@@ -267,7 +267,7 @@ def tokens(P):
         ("Type / class", "entity.name.type entity.name.class entity.name.namespace entity.other.inherited-class entity.name.struct entity.name.enum", "ent", None),
         ("Storage type", "storage storage.type storage.type.built-in storage.type.primitive", "store", None),
         ("Variable", "variable variable.other variable.other.readwrite meta.definition.variable", "var", None),
-        ("Parameter", "variable.parameter meta.function.parameters variable.parameter.function", "var", "italic"),
+        ("Parameter", "variable.parameter variable.parameter.function", "var", "italic"),
         ("self / this", "variable.language variable.parameter.function.language.special.self.python variable.language.special.self.python", "pink", "italic"),
         ("Property", "variable.other.property variable.other.object.property support.variable.property meta.object-literal.key", "var", None),
         ("Support function/class", "support support.function support.class support.type support.function.builtin support.type.primitive", "aqua", None),

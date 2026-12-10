@@ -2,6 +2,12 @@
 
 All notable changes to the **Oxford Brookes Racing Autonomous Theme** are recorded here.
 
+## [1.0.1]
+
+- Fixed keywords and operators (such as the `|` pipe) being drawn in italic bold. They are now upright.
+- Fixed function parameter lists being italic. Only the parameter names are italic now.
+- Comments stay italic, so some fonts draw characters such as `|` slanted inside them.
+
 ## [1.0.0]
 
 First release.

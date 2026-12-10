@@ -309,8 +309,7 @@
     {
       "name": "OBRA Comment doc keyword",
       "scope": [
-        "comment.block.documentation",
-        "keyword",
+        "keyword.other.documentation",
         "storage.type.class.jsdoc"
       ],
       "settings": {
@@ -459,7 +458,6 @@
       "name": "OBRA Parameter",
       "scope": [
         "variable.parameter",
-        "meta.function.parameters",
         "variable.parameter.function"
       ],
       "settings": {

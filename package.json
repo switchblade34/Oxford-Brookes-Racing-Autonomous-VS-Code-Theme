@@ -2,7 +2,7 @@
   "name": "oxford-brookes-racing-autonomous-theme",
   "displayName": "Oxford Brookes Racing Autonomous Theme",
   "description": "Dark and Light themes for Oxford Brookes Racing Autonomous (OBRA), built from the team's Racing Pink, Neo Turquoise, Ash and Carbon Grey brand colours.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "switchblade34",
   "engines": {
     "vscode": "^1.75.0"

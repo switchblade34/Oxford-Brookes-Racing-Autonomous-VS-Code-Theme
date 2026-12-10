@@ -62,7 +62,7 @@ manifest = f'''<?xml version="1.0" encoding="utf-8"?>
     <GalleryBanner Color="{banner.get("color", "#000000")}" Theme="{banner.get("theme", "dark")}" />
   </Metadata>
   <Installation>
-    <InstallationTarget Id="Microsoft.VisualStudio.Code" Version="{pkg["engines"]["vscode"]}" />
+    <InstallationTarget Id="Microsoft.VisualStudio.Code" />
   </Installation>
   <Dependencies />
   <Assets>

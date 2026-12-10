@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme/main/images/obra_icon.png" alt="OBRA theme icon" width="128" height="128" />
 </p>
 
-Dark and Light themes for **Oxford Brookes Racing Autonomous (OBRA)**, the Formula Student UK AI team. Colours come from the team's brand guidelines: Racing Pink, Neo Turquoise, Ash and Carbon Grey.
+Dark and Light themes for **Oxford Brookes Racing Autonomous (OBRA)**, the Formula Student UK driverless team. Colours come from the team's brand guidelines: Racing Pink, Neo Turquoise, Ash and Carbon Grey.
 
 ## Themes
 
@@ -33,6 +33,8 @@ The syntax colours add a few shades in the same family (coral, ice blue, orchid 
 - **Editor extras:** six-colour bracket pair colorization, inlay hints, error and warning squiggles in separate colours, and diff views.
 - **Workbench:** terminal (16 ANSI colours), source control, debugging, search, notifications and status bar.
 
+> **CMake:** VS Code has no built-in CMake support. Install a CMake language extension (for example *CMake* or *CMake Tools*) to get syntax highlighting.
+
 ## Recommended settings
 
 ```jsonc
@@ -43,7 +45,13 @@ The syntax colours add a few shades in the same family (coral, ice blue, orchid 
 }
 ```
 
-The themes work with whatever font you already use.
+The themes work with whatever font you already use. Comments are italic, and some fonts slant characters such as `|` in their italic style. To keep comments upright, add this to your settings:
+
+```jsonc
+"editor.tokenColorCustomizations": {
+  "textMateRules": [{ "scope": "comment", "settings": { "fontStyle": "" } }]
+}
+```
 
 ## Install
 
