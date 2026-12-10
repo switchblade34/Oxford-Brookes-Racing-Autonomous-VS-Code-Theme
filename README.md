@@ -6,6 +6,8 @@
 
 Dark and Light themes for **Oxford Brookes Racing Autonomous (OBRA)**, the Formula Student UK driverless team. Colours come from the team's brand guidelines: Racing Pink, Neo Turquoise, Ash and Carbon Grey.
 
+**[Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=switchblade34.oxford-brookes-racing-autonomous-theme)**
+
 ## Themes
 
 | Theme | Description |
@@ -55,8 +57,8 @@ The themes work with whatever font you already use. Comments are italic, and som
 
 ## Install
 
-- **Marketplace:** search for *Oxford Brookes Racing Autonomous Theme* in the Extensions view.
-- **From a file:** download the `.vsix` and run `code --install-extension oxford-brookes-racing-autonomous-theme-1.0.0.vsix`, or use **Extensions → … → Install from VSIX**.
+- **Marketplace:** [install it from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=switchblade34.oxford-brookes-racing-autonomous-theme), or search for *Oxford Brookes Racing Autonomous Theme* in the Extensions view.
+- **From a file:** download the `.vsix` and run `code --install-extension oxford-brookes-racing-autonomous-theme-1.0.1.vsix`, or use **Extensions → … → Install from VSIX**.
 
 ## Development
 
